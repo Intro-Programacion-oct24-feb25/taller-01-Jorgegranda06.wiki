@@ -18,6 +18,9 @@ Los pasos para crear un proyecto en **Netbeans** es el siguiente:
 ![image](https://github.com/user-attachments/assets/0a8e71a4-fa85-4918-99f8-76705c0e6744)
 ## 7.Nos ubicamos en public static void para ubicar el código que vayamos a utilizar
 ![image](https://github.com/user-attachments/assets/60a84c38-119c-484e-944b-5624431d605e)
+## 8.Seleccionamos el código que vamos a utilizar 
+![image](https://github.com/user-attachments/assets/5d79ed13-f737-4c66-a231-f4d3a452da46)
+
 
 
 
