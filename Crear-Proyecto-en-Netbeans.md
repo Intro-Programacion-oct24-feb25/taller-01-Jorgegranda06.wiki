@@ -20,7 +20,12 @@ Los pasos para crear un proyecto en **Netbeans** es el siguiente:
 ![image](https://github.com/user-attachments/assets/60a84c38-119c-484e-944b-5624431d605e)
 ## 8.Seleccionamos el código que vamos a utilizar el cual es System.out.printial("");
 ![image](https://github.com/user-attachments/assets/2a64690b-e9e5-43c3-967a-8cb2d3350ccc)
-
+## 9. Colocamos en el parentisis la palabra que necesitemos para el código
+![image](https://github.com/user-attachments/assets/d5b034ec-58d4-424b-935f-63036cc3b85f)
+## 10.En el proyecto que creamos los seleccionamos y ponemos la opción Run files
+![image](https://github.com/user-attachments/assets/2be948fe-ffb7-45d3-a41f-5882ce54ce88)
+## 11.Al seleccionar la opción Run Files se nos genera en la parte inferior derecha se nos genera la palabra código que utilizamos y así creamos nuestro proyecto en Netbeans
+![image](https://github.com/user-attachments/assets/6d3276d4-6159-43a8-a371-029771412f1f)
 
 
 
